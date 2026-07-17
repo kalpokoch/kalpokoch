@@ -1,66 +1,33 @@
 # Kalpojyoti Koch
 
-ML Engineer · Full Stack Developer · BTech Computer Science
+**ML Engineer** building AI systems across healthcare, audio, and NLP — from model architecture to deployment, optimized for real-world latency and compute constraints.
 
-Building production AI systems across medical imaging, audio classification, and NLP — optimized for real-world latency and compute constraints.
-
-[kalpo.netlify.app](https://kalpo.netlify.app) · [linkedin.com/in/kalpo07](https://linkedin.com/in/kalpo07) · [kalpokoch@gmail.com](mailto:kalpokoch@gmail.com) · [github.com/kalpokoch](https://github.com/kalpokoch)
+📍 Kokrajhar, Assam, India · [kalpo.netlify.app](https://kalpo.netlify.app) · [LinkedIn](https://linkedin.com/in/kalpo07) · [kalpokoch@gmail.com](mailto:kalpokoch@gmail.com)
 
 ---
 
-## Tech Stack
+### Experience
 
-| Domain | Tools |
-|---|---|
-| Languages | Python, C++, SQL |
-| ML / DL | PyTorch, TensorFlow, scikit-learn, LangChain, OpenCV |
-| Backend & APIs | FastAPI, Node.js, Express.js |
-| Infrastructure | Docker, Git, MongoDB, ChromaDB |
-| Deployment | HuggingFace, Netlify, Streamlit |
+- **Project Research Scientist**, Amity Centre for AI *(Jun 2026–Present)* — ICMR-NIRBI funded TB research; predictive models for pharmacokinetics and drug monitoring
+- **Project Engineer**, Amity Centre for AI *(Oct 2025–Mar 2026)* — Multi-label viral classifier on 5.4M+ records, 0.71 F1, beat XGBoost by 2%
+- **AI/ML Intern**, NIELIT Kokrajhar *(Aug–Oct 2025)* — Respiratory audio classifier, 1.27M params, <1s CPU inference
+- **Technical Intern**, NEEPCO Shillong *(Jul–Aug 2024)* — RAG policy chatbot, quantized TinyLlama on CPU-only infra
 
----
+### Projects
 
-## Projects
-
-| Project | Description | Metrics |
+| | Stack | Result |
 |---|---|---|
-| [Gallbladder Carcinoma Detection](https://gbca.netlify.app) | Dual-path CBAM+MSAM CNN on CT scans · AIIMS Delhi collaboration | 86% acc · 0.893 AUC-ROC |
-| [ICMR Virus Classifier](https://virusprednie.netlify.app) | Custom Gated Residual Transformer on 5.4M+ patient records · 26 diseases | 0.71 F1 · beats XGBoost |
-| [Respiratory Screener](https://respiratoryscreener.netlify.app) | CNN on 5K+ cough audio · focal loss + SpecAugment · FastAPI + React | <1s CPU inference |
-| [NEEPCO RAG Chatbot](https://neepcodop.netlify.app) | Quantized TinyLlama + ChromaDB + bge-large-en-v1.5 for policy retrieval | CPU-optimized |
-| Automated Attendance | ResNet50 facial recognition · 75K+ image custom dataset · SQL-integrated | Real-time inference |
+| **[Gallbladder Carcinoma Detection](https://gbca.netlify.app)** — AIIMS Delhi collaboration | CBAM+MSAM CNN, Grad-CAM++ | 86% acc · 0.893 AUC-ROC |
+| **[Viral Infection Classifier](https://virusprednie.netlify.app)** — ICMR-NIE, 26 diseases | Custom Gated Residual Transformer | 0.71 F1, beats XGBoost |
+| **[Respiratory Screener](https://respiratoryscreener.netlify.app)** | CNN + FastAPI + React | <1s CPU inference |
+| **[Agentic BI Dashboard](https://bi-agent.streamlit.app)** — Monday.com | Dual-model LLaMA 3.3 70B/8B | 69K→1.5K tokens/query |
+| **[NEEPCO RAG Chatbot](https://neepcodop.netlify.app)** | TinyLlama + ChromaDB + bge-large | CPU-optimized |
+| **Automated Attendance System** | ResNet50, 75K+ images | Real-time inference |
 
----
+### Stack
 
-## Experience
+`Python` `C++` `SQL` · `PyTorch` `TensorFlow` `scikit-learn` `LangChain` `OpenCV` · `FastAPI` `Node.js` · `Docker` `MongoDB` `ChromaDB` · `HuggingFace` `Netlify` `Streamlit`
 
-**Project Engineer** — Amity Centre for AI, Noida *(Oct 2025 – Present)*  
-Developing a multi-label classifier on the ICMR-NIE dataset for 26 viral infection predictions. Built a Custom Gated Residual Transformer achieving 0.71 F1-score, outperforming XGBoost by 2%.
+### Education
 
-**AI/ML Intern** — NIELIT, Kokrajhar *(Aug 2025 – Oct 2025)*  
-Built a CNN-based respiratory audio classifier using focal loss and SpecAugment on 5K+ cough samples. Deployed FastAPI backend and React frontend with <1s CPU inference.
-
-**Technical Intern** — NEEPCO, Shillong *(Jul 2024 – Aug 2024)*  
-Deployed a RAG policy chatbot using quantized TinyLlama with ChromaDB vector search and bge-large-en-v1.5 embeddings for clause-level semantic retrieval on resource-constrained infrastructure.
-
----
-
-## Education
-
-**BTech, Computer Science** — Central Institute of Technology *(Aug 2021 – May 2025)*  
-Coursework: Machine Learning · Deep Learning · NLP · DSA · Computational Theory · Databases
-
----
-
-<details>
-<summary>Certifications</summary>
-
-- Fundamentals of Deep Learning — NVIDIA *(Dec 2025)*
-
-</details>
-
----
-
-## Contact
-
-[kalpokoch@gmail.com](mailto:kalpokoch@gmail.com) · [linkedin.com/in/kalpo07](https://linkedin.com/in/kalpo07) · [kalpo.netlify.app](https://kalpo.netlify.app)
+**BTech Computer Science**, Central Institute of Technology *(2021–2025)* · NVIDIA Fundamentals of Deep Learning *(2025)*
